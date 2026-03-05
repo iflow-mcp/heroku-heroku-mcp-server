@@ -1,11 +1,11 @@
 {
-  "name": "@heroku/mcp-server",
+  "name": "@iflow-mcp/heroku-heroku-mcp-server",
   "description": "Heroku Platform MCP Server",
   "version": "1.2.0",
   "author": "Heroku",
   "bugs": "https://github.com/heroku/heroku-mcp-server/issues",
   "bin": {
-    "heroku-mcp-server": "bin/heroku-mcp-server.mjs"
+    "iflow-mcp_heroku-heroku-mcp-server": "bin/heroku-mcp-server.mjs"
   },
   "type": "module",
   "dependencies": {
